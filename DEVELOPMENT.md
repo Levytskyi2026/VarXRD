@@ -9,3 +9,6 @@ The common engine derives from ThermoXRD v1.7.0 and the generalized v1.8.0 devel
 See ACKNOWLEDGMENTS.md for scientific assistance and facilities. The original experimental data remain private.
 
 After the above author test, a WSL export issue was reported for VarXRD v1.0.1; Windows worked correctly. VarXRD v1.0.2 uses an explicit export-format selector before the save dialog instead of a fixed PNG default. The patch has automated regression coverage; the author approved the corrective release on 25 December 2026.
+
+
+On 26 December 2026 the author confirmed successful hands-on operation of VarXRD 1.0.3 on Windows and WSL2 Ubuntu. All 113 automated tests passed for the approved candidate. Current release changes are limited to release identifiers, documentation, synthetic illustrations and packaging; the approved core is unchanged. No independent native executable compilation was performed.

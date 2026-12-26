@@ -8,8 +8,8 @@ Download the Linux source archive to Windows. If it is in the usual Windows Down
 
 ```bash
 cd ~
-tar -xzf "/mnt/c/Users/YOUR_WINDOWS_USERNAME/Downloads/VarXRD_v1.0.2_Stable_Linux_WSL2_Source.tar.gz"
-cd ~/VarXRD_v1.0.2
+tar -xzf "/mnt/c/Users/YOUR_WINDOWS_USERNAME/Downloads/VarXRD_v1.0.3_Stable_Linux_WSL2_Source.tar.gz"
+cd ~/VarXRD_v1.0.3
 ```
 
 If already extracted in your Linux home directory, just use the last command. Confirm that `ls` shows app.py, install.sh and requirements.txt. Keep the installation on the Linux filesystem rather than creating a virtual environment on /mnt/c.
@@ -33,7 +33,7 @@ python3 -m venv .venv
 .venv/bin/python app.py
 ```
 
-Internet access is required for initial package installation. The software runs locally after installation. Subsequent launch: `cd ~/VarXRD_v1.0.2 && bash launch.sh`.
+Internet access is required for initial package installation. The software runs locally after installation. Subsequent launch: `cd ~/VarXRD_v1.0.3 && bash launch.sh`.
 
 ## Batch Renamer, desktop icons, Linux build and tests
 

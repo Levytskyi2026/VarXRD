@@ -1,0 +1,3 @@
+ae21a578873e7c3a39f11026f5b9c462ffe09516c5450ea52e14a33cc8d88c28  VarXRD_v1.0.3_Stable_Windows_Source.zip
+9d72fb19acbceacb33b1c26a305e90e26f897104a08cabf2afa313a8aa9876d9  VarXRD_v1.0.3_Stable_Linux_WSL2_Source.tar.gz
+8ec2e78f3b3d59761ba5edf48c6241b4b6b452aa7e97b751dd98c9d156ac478b  VarXRD_v1.0.3_Software_Note.pdf
